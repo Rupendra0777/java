@@ -25,7 +25,7 @@ public class Vector {
 	}
 	Vector subtract(Vector other) {
 		double x = this.x - other.x;
-		double y = this.y - other.y;
+		double y =this.y - other.y;
 		return new Vector(x,y);
 		
 	}

@@ -32,8 +32,12 @@ public class Main {
 		alice.yearsUntilRetirement();
 		rob.yearsUntilRetirement();
 		
-		Vector v1 = new Vector(2,5);
-		Vector v2 = new Vector(3,4);
+		//Vector v1 = new Vector(2,5);
+		//Vector v2 = new Vector(3,4);
+		Vector v1 = new Vector(3, 4);
+		Vector v2 = new Vector(9, 10);
+		
+		
 		
 		System.out.println(v1.getX());
 		
@@ -56,11 +60,16 @@ public class Main {
 		double len = v2.length();
 		System.out.println(len);
 
+		//rectangle
 		
+		Rectangle rectangle = new Rectangle(v1, v2);
 		
-		
-		
-		
+		System.out.println("width: " + rectangle.getWidth());
+		System.out.println("Height: " + rectangle.getHeight());
+        System.out.println("Area: " + rectangle.getArea());
+        
+        //circle
+        
 
 
 
