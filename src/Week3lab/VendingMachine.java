@@ -28,7 +28,7 @@ public class VendingMachine {
     
     int refund() {
         int amount = balance;
-        balance = 0;
+        balance = 0; //reset the customer balance to 0 
         return amount;
     }
     
@@ -45,6 +45,9 @@ public class VendingMachine {
     
     void restock() {
         candyBars = CANDY_CAPACITY;
+    }
+    int getCandyCapacity() {
+    	return candyBars;
     }
 }    
 
