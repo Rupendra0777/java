@@ -9,7 +9,7 @@ class QueryString {
     String data;
 
     // Constructor
-    QueryString(String data) {
+     QueryString(String data) {
         this.data = data;
     }
 

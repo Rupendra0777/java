@@ -6,6 +6,7 @@ public class getGuessesRemainingMain {
 		// TODO Auto-generated method stub
 		  GuessingGame game = new GuessingGame(40);
 	      game.guess(50);
+	      game.guess(41);
 
 	}
 

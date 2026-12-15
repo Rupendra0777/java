@@ -19,7 +19,7 @@ public class GuessingGame {
     }
     
     public boolean isOver() {
-        return over;
+        return over;		
     }
     
     public boolean isWon() {
